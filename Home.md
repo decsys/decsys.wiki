@@ -2,7 +2,9 @@ Welcome to the DECSYS Survey Platform wiki.
 
 These pages contain primarily technical information regarding the platform itself, and its future roadmap from a technical perspective.
 
-More general project information may be found on the project's main site (`//TODO`) or the public [Azure DevOps Project](https://dev.azure.com/UniversityOfNottingham/DECSYS) overview.
+Further documentation may be found on the [Documentation Site](https://decsys.github.io/decsys/)
+
+More general project information may be found on the project's page [here](http://www.lucidresearch.org/decsys.html)
 
 Technical information on other areas of the project may typically be found in those areas' own git repositories here on GitHub.
 
@@ -21,8 +23,6 @@ Everything currently runs in the single .NET Core Kestrel server process, as thi
 ## Brief Future Roadmap
 
 1. Further Questionnaire Builder work
-    - new Internal Page Components such as Separators, Borders etc...
-    - Single Whole Page previews
     - fewer page reloads
 1. Provide a Single process Docker image
 1. Remote Administration (identity driven access)
